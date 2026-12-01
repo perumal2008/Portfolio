@@ -80,6 +80,13 @@ personal-portfolio/
    npm test
    ```
 
+## Hosting on GitHub Pages
+
+The repository includes both a GitHub Actions workflow (`.github/workflows/deploy.yml`) and a prebuilt `gh-pages` branch so you can host at **`https://perumal2008.github.io/Portfolio/`**:
+
+1. Open **Settings → Pages** in your GitHub repository (`https://github.com/perumal2008/Portfolio/settings/pages`).
+2. Either set **Source** to **GitHub Actions** (recommended: auto-builds and deploys every push to `main`), or select **Deploy from a branch** → **`gh-pages`** → **`/ (root)`**.
+
 ## Customization Guide
 
 Update your personal details in two places before deploying:
