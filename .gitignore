@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Production build output
+dist/
+dist-ssr/
+
+# Local environment & editor artifacts
+.env
+.env.local
+.env.*.local
+*.local
+.DS_Store
+Thumbs.db

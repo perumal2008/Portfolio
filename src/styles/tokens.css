@@ -1,0 +1,50 @@
+:root {
+  /* Core Brand Palette (Exact Design Spec) */
+  --bg-primary: #0B1120;
+  --bg-secondary: #111827;
+  --accent-primary: #3B82F6;
+  --accent-secondary: #06B6D4;
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+
+  /* Derived Surface & Contrast Tokens */
+  --bg-elevated: rgba(17, 24, 39, 0.85);
+  --bg-glass: rgba(11, 17, 32, 0.82);
+  --bg-card-hover: rgba(17, 24, 39, 0.98);
+  --accent-btn-start: #2563EB;
+  --accent-btn-end: #0891B2;
+  --accent-text-bright: #60A5FA;
+  --cyan-text-bright: #22D3EE;
+  --success-color: #10B981;
+  --error-color: #F87171;
+  --warning-color: #FBBF24;
+
+  /* Borders & Glows */
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-medium: rgba(148, 163, 184, 0.24);
+  --border-accent: rgba(59, 130, 246, 0.45);
+  --glow-blue: rgba(59, 130, 246, 0.18);
+  --glow-cyan: rgba(6, 182, 212, 0.16);
+
+  /* Typography */
+  --font-display: 'Poppins', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+
+  /* Spacing & Layout */
+  --container-max: 1160px;
+  --nav-height: 74px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* Shadows & Motion */
+  --shadow-card: 0 14px 36px -12px rgba(2, 6, 23, 0.72), 0 0 0 1px var(--border-subtle);
+  --shadow-card-hover: 0 22px 48px -12px rgba(2, 6, 23, 0.88), 0 0 28px -8px rgba(59, 130, 246, 0.25);
+  --shadow-btn: 0 10px 26px -6px rgba(59, 130, 246, 0.42);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-smooth);
+  --transition-base: 280ms var(--ease-smooth);
+}
